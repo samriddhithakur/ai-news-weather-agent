@@ -1,0 +1,32 @@
+AI News and Weather Agent
+
+Project Description
+
+An interactive Python-based agent that allows users to ask for the latest news and weather information through the terminal.
+
+Features
+
+- Fetches the latest news headlines.
+- Provides weather information.
+- Accepts user input through the terminal.
+- Displays results directly in the terminal.
+
+Technologies Used
+
+- Python
+- XML parsing
+- urllib
+
+How to Run
+
+1. Download or clone the repository.
+2. Open the project folder in VS Code.
+3. Run:
+
+python main.py
+
+4. Follow the menu and enter your choice.
+
+Author
+
+Samriddhi Thakur
