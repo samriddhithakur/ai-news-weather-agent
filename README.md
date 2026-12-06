@@ -17,7 +17,6 @@ answers directly in the terminal.
 - Python 3.13
 - News API
 - Weather API
-- Python IDLE
 
 ## Project Goal
 The goal is to build a simple and interactive
